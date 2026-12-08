@@ -1,3 +1,3 @@
 # Portfolio design
 
-A charcoal canvas, cool slate panels, and mint links set the visual direction. The compact navigation rail anchors a two-column composition on desktop. Skills occupy the largest panel in the opening view. The avatar, activity calendar, and linked work provide concrete evidence. On narrow screens the navigation condenses and the reading order remains skills, projects, and activity. Use clear focus indicators and short press feedback with reduced-motion support.
+The profile uses a graphite workspace with a compact top bar, a work index, and a profile panel alongside a featured project. Shared insets align the biography and technology groups. Project cards pair covers and icons with short descriptions. Smaller screens keep the top navigation and move the work cards into one column. Focus rings and short press feedback support keyboard and touch use.

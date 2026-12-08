@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#111418">
+  <meta name="theme-color" content="#161819">
   <meta name="description" content="Amir Sepehri is a software engineer working across full-stack development, Web3, distributed systems, DevOps, and applied AI.">
   <title>Amir Sepehri · Developer portfolio</title>
   <link rel="stylesheet" href="style.css">
@@ -12,84 +12,149 @@
 <body>
   <a class="skip" href="#intro">Skip to content</a>
   <div class="layout">
-    <aside class="rail" aria-label="Portfolio navigation">
-      <div class="identity">
-        <p>Amir Sepehri</p>
-        <a href="https://github.com/AmirMolotov">@AmirMolotov</a>
-      </div>
-      <nav aria-label="Sections">
+    <header class="topbar">
+      <a class="identity" href="#intro"><img src="avatar.webp" width="32" height="32" alt=""> <span>Amir Sepehri</span></a>
+      <nav aria-label="Portfolio">
         <ul>
-          <li><a href="#skills">Skills</a></li>
-          <li><a href="#background">Background</a></li>
+          <li><a href="#intro">Profile</a></li>
+          <li><a href="#skills">Technologies</a></li>
           <li><a href="#projects">Work</a></li>
           <li><a href="#activity">Activity</a></li>
         </ul>
       </nav>
-      <a class="profile-link" href="https://github.com/AmirMolotov">GitHub profile <span class="arrow" aria-hidden="true"></span></a>
-    </aside>
+      <a class="header-link" href="https://github.com/AmirMolotov">GitHub <span class="arrow" aria-hidden="true"></span></a>
+    </header>
 
-    <main>
-      <div class="opening">
-        <section class="panel intro-panel" id="intro" tabindex="-1" aria-labelledby="headline">
-          <h1 id="headline">Software engineer</h1>
-          <p class="intro">I’m Amir Sepehri, based in Shiraz, Iran. I work across the stack, from browser interfaces to APIs and services that handle live data. My Web3 work includes Telegram Mini Apps, and I also work with distributed systems, DevOps, and applied AI.</p>
-        </section>
-        <figure class="panel portrait">
-          <img src="avatar.webp" width="460" height="460" alt="Amir Sepehri outdoors">
-          <figcaption>Amir Sepehri</figcaption>
-        </figure>
-      </div>
-
-      <section class="panel technologies" id="skills" aria-labelledby="technologies-title">
-        <h2 id="technologies-title">Technologies</h2>
-        <dl class="skill-list">
-          <div><dt>Frontend</dt><dd>JavaScript, TypeScript, HTML, CSS, React, Redux, Vue, AngularJS, Next.js, Nuxt, React Spectrum, Vuetify, Materialize CSS, Leaflet, Chrome extensions</dd></div>
-          <div><dt>Backend and APIs</dt><dd>Go, Rust, Java, Node.js, Express, FeathersJS, GraphQL, Apollo Client, ServiceNow, Socket.IO</dd></div>
-          <div><dt>Databases and identity</dt><dd>PostgreSQL, MongoDB, SQLite, Cloud Firestore, Firebase Authentication, Sequelize, Knex</dd></div>
-          <div><dt>System design</dt><dd>Distributed systems, horizontal scaling, event-driven architecture, real-time data, Kafka, RabbitMQ</dd></div>
-          <div><dt>DevOps</dt><dd>Docker, Kubernetes, GitHub Actions, CI/CD</dd></div>
-          <div><dt>Web3</dt><dd>Telegram Mini Apps, consumer crypto products, Web3 gaming</dd></div>
-          <div><dt>Generative AI and machine learning</dt><dd>Large language models (LLMs), retrieval-augmented generation (RAG), machine learning</dd></div>
-          <div><dt>Desktop tooling</dt><dd>WebView2, Wails, Rune</dd></div>
-        </dl>
-      </section>
-
-      <section class="panel background" id="background" aria-labelledby="background-title">
-        <header class="section-header">
-          <h2 id="background-title">Background</h2>
-          <a class="text-link" href="https://www.linkedin.com/in/amir-sepehri-119499133/">LinkedIn <span class="arrow" aria-hidden="true"></span></a>
-        </header>
-        <p>I studied computer science at Shiraz University. My experience spans accessible web interfaces, real-time data and messaging, performance work, and integrations with third-party services.</p>
-      </section>
-
-      <section class="panel projects" id="projects" aria-labelledby="projects-title">
-        <header class="section-header">
-          <h2 id="projects-title">Selected work</h2>
-          <a class="text-link" href="https://github.com/AmirMolotov?tab=repositories">All repositories <span class="arrow" aria-hidden="true"></span></a>
-        </header>
-        <ul class="project-list">
-          <li><a class="project featured" href="https://momentummania.com/">
-            <div><h3>Momentum Mania</h3><p>A Telegram game built around predicting short-term movements in crypto prices.</p></div>
-            <span class="stack">Telegram Mini App</span><span class="arrow" aria-hidden="true"></span>
-          </a></li>
-          <li><a class="project" href="https://ticktom.com/landing">
-            <div><h3>TiCkTOM Universe</h3><p>A Web3 strategy game with a live map, player raids, and an in-game marketplace.</p></div>
-            <span class="stack">Web3 gaming</span><span class="arrow" aria-hidden="true"></span>
-          </a></li>
+    <div class="workspace">
+      <nav class="panel work-index" aria-labelledby="index-title">
+        <h2 id="index-title">Work index</h2>
+        <ul>
+        <li><a href="#work-momentum"><img class="app-icon" src="assets/projects/icon-momentum.webp" alt="" width="32" height="32"> <span>Momentum Mania</span></a></li>
+        <li><a href="#work-ticktom"><img class="app-icon" src="assets/projects/icon-ticktom.webp" alt="" width="32" height="32"> <span>TiCkTOM Universe</span></a></li>
+        <li><a href="#work-scheduler"><img class="app-icon" src="assets/projects/icon-scheduler.webp" alt="" width="32" height="32"> <span>Molo Scheduler</span></a></li>
+        <li><a href="#work-tracker"><img class="app-icon" src="assets/projects/icon-tracker.webp" alt="" width="32" height="32"> <span>Molo Tracker</span></a></li>
+        <li><a href="#work-tree-mapper"><img class="app-icon" src="assets/projects/icon-tree-mapper.webp" alt="" width="32" height="32"> <span>Molotov Tree Mapper</span></a></li>
+        <li><a href="#work-molo-view"><img class="app-icon" src="assets/projects/icon-molo-view.webp" alt="" width="32" height="32"> <span>Molo View</span></a></li>
+        <li><a href="#work-molovox"><img class="app-icon" src="assets/projects/icon-molovox.webp" alt="" width="32" height="32"> <span>Molovox Labs</span></a></li>
         </ul>
-      </section>
+      </nav>
 
-      <section class="panel activity" id="activity" aria-labelledby="activity-title">
-        <header class="section-header">
-          <h2 id="activity-title">GitHub activity</h2>
-          <a class="text-link" href="https://github.com/AmirMolotov#contribution-activity">Latest activity <span class="arrow" aria-hidden="true"></span></a>
-        </header>
-        <p class="activity-summary"><strong>1,217 contributions</strong> in the year through <time datetime="2026-12-08">Dec 8, 2026</time></p>
-        <div class="months" hidden aria-hidden="true"><span>Jan</span><span>Mar</span><span>May</span><span>Jul</span><span>Sep</span><span>Nov</span></div>
-        <div class="calendar" hidden role="img" aria-label="Contribution calendar. Darker squares indicate fewer contributions and brighter squares indicate more."></div>
-        <div class="legend" hidden aria-hidden="true">Less <i data-level="0"></i><i data-level="1"></i><i data-level="2"></i><i data-level="3"></i><i data-level="4"></i> More</div>
-      </section>
-    </main>
+      <main>
+        <div class="opening">
+          <section class="panel profile" id="intro" tabindex="-1" aria-labelledby="headline">
+            <div class="profile-heading">
+              <img class="portrait" src="avatar.webp" width="460" height="460" alt="Amir Sepehri outdoors">
+              <div>
+                <h1 id="headline">Amir Sepehri</h1>
+                <p class="role">Software engineer</p>
+                <p class="location">Shiraz, Iran</p>
+              </div>
+            </div>
+            <p class="intro">I work across the stack, from browser interfaces to APIs and services that handle live data. My Web3 work includes Telegram Mini Apps, and I also work with distributed systems, DevOps, and applied AI.</p>
+            <div class="background" id="background">
+              <h2>Background</h2>
+              <p>I studied computer science at Shiraz University. My experience spans accessible web interfaces, real-time data and messaging, performance work, and integrations with third-party services.</p>
+              <a class="text-link" href="https://www.linkedin.com/in/amir-sepehri-119499133/">LinkedIn <span class="arrow" aria-hidden="true"></span></a>
+            </div>
+          </section>
+
+          <a class="panel preview" href="#work-scheduler" aria-label="Molo Scheduler in Selected work">
+            <div class="preview-heading"><img class="app-icon" src="assets/projects/icon-scheduler.webp" alt="" width="32" height="32"><div><h2>Molo Scheduler</h2><p>Calendar planner</p></div><span class="arrow" aria-hidden="true"></span></div>
+            <img class="preview-image" src="assets/projects/cover-scheduler.webp" alt="Molo Scheduler promotional preview" width="800" height="450">
+          </a>
+        </div>
+
+        <section class="panel technologies" id="skills" aria-labelledby="technologies-title">
+          <h2 id="technologies-title">Technologies</h2>
+          <dl class="skill-list">
+            <div><dt>Frontend</dt><dd>JavaScript, TypeScript, HTML, CSS, React, Redux, Vue, AngularJS, Next.js, Nuxt, React Spectrum, Vuetify, Materialize CSS, Leaflet, Chrome extensions</dd></div>
+            <div><dt>Backend and APIs</dt><dd>Go, Rust, Java, Node.js, Express, FeathersJS, GraphQL, Apollo Client, ServiceNow, Socket.IO</dd></div>
+            <div><dt>Databases and identity</dt><dd>PostgreSQL, MongoDB, SQLite, Cloud Firestore, Firebase Authentication, Sequelize, Knex</dd></div>
+            <div><dt>System design</dt><dd>Distributed systems, horizontal scaling, event-driven architecture, real-time data, Kafka, RabbitMQ</dd></div>
+            <div><dt>DevOps</dt><dd>Docker, Kubernetes, GitHub Actions, CI/CD</dd></div>
+            <div><dt>Web3</dt><dd>Telegram Mini Apps, consumer crypto products, Web3 gaming</dd></div>
+            <div><dt>Generative AI and machine learning</dt><dd>Large language models (LLMs), retrieval-augmented generation (RAG), machine learning</dd></div>
+            <div><dt>Desktop tooling</dt><dd>WebView2, Wails, Rune</dd></div>
+          </dl>
+        </section>
+
+        <section class="panel projects" id="projects" aria-labelledby="projects-title">
+          <header class="section-header">
+            <h2 id="projects-title">Selected work</h2>
+            <a class="text-link" href="https://github.com/AmirMolotov?tab=repositories">All repositories <span class="arrow" aria-hidden="true"></span></a>
+          </header>
+          <ul class="project-list">
+          <li id="work-momentum"><a class="project" href="https://momentummania.com/">
+            <img class="project-image" src="assets/projects/cover-momentum.webp" alt="Illustrated Momentum Mania artwork" width="800" height="450" loading="lazy" decoding="async">
+            <div class="project-info">
+              <div class="project-title"><img class="app-icon" src="assets/projects/icon-momentum.webp" alt="" width="32" height="32"><h3>Momentum Mania</h3><span class="arrow" aria-hidden="true"></span></div>
+              <p>Predict short-term crypto price movements in a Telegram Mini App.</p>
+              <span class="stack">Telegram game</span>
+            </div>
+          </a></li>
+          <li id="work-ticktom"><a class="project" href="https://ticktom.com/landing">
+            <img class="project-image" src="assets/projects/cover-ticktom.webp" alt="TiCkTOM Universe promotional artwork" width="800" height="450" loading="lazy" decoding="async">
+            <div class="project-info">
+              <div class="project-title"><img class="app-icon" src="assets/projects/icon-ticktom.webp" alt="" width="32" height="32"><h3>TiCkTOM Universe</h3><span class="arrow" aria-hidden="true"></span></div>
+              <p>A Web3 strategy game with a live map, raids, and an in-game marketplace.</p>
+              <span class="stack">Web3 game</span>
+            </div>
+          </a></li>
+          <li id="work-scheduler"><a class="project" href="https://scheduler.momentummania.com/">
+            <img class="project-image" src="assets/projects/cover-scheduler.webp" alt="Molo Scheduler promotional preview" width="800" height="450" loading="lazy" decoding="async">
+            <div class="project-info">
+              <div class="project-title"><img class="app-icon" src="assets/projects/icon-scheduler.webp" alt="" width="32" height="32"><h3>Molo Scheduler</h3><span class="arrow" aria-hidden="true"></span></div>
+              <p>Fit recurring activities around your Google Calendar and review available sessions before saving a plan.</p>
+              <span class="stack">Calendar planner</span>
+            </div>
+          </a></li>
+          <li id="work-tracker"><a class="project" href="https://github.com/AmirMolotov/molo-tracker">
+            <img class="project-image" src="assets/projects/cover-tracker.webp" alt="Illustration of activity blocks on a timeline" width="800" height="450" loading="lazy" decoding="async">
+            <div class="project-info">
+              <div class="project-title"><img class="app-icon" src="assets/projects/icon-tracker.webp" alt="" width="32" height="32"><h3>Molo Tracker</h3><span class="arrow" aria-hidden="true"></span></div>
+              <p>Review time spent in Windows apps with a timeline, charts, and a calendar.</p>
+              <span class="stack">Rust · Rune</span>
+            </div>
+          </a></li>
+          <li id="work-tree-mapper"><a class="project" href="https://github.com/AmirMolotov/molotov-tree-mapper">
+            <img class="project-image" src="assets/projects/cover-tree-mapper.webp" alt="Illustration of files branching through a directory tree" width="800" height="450" loading="lazy" decoding="async">
+            <div class="project-info">
+              <div class="project-title"><img class="app-icon" src="assets/projects/icon-tree-mapper.webp" alt="" width="32" height="32"><h3>Molotov Tree Mapper</h3><span class="arrow" aria-hidden="true"></span></div>
+              <p>Export directory trees and selected files to Markdown and restore projects from a report.</p>
+              <span class="stack">Go · Wails</span>
+            </div>
+          </a></li>
+          <li id="work-molo-view"><a class="project" href="https://github.com/AmirMolotov/molo-view">
+            <img class="project-image" src="assets/projects/cover-molo-view.webp" alt="Illustration of a video wall showing six scenes" width="800" height="450" loading="lazy" decoding="async">
+            <div class="project-info">
+              <div class="project-title"><img class="app-icon" src="assets/projects/icon-molo-view.webp" alt="" width="32" height="32"><h3>Molo View</h3><span class="arrow" aria-hidden="true"></span></div>
+              <p>Arrange video sources in a resizable wall and listen to a pane by hovering over it.</p>
+              <span class="stack">Rust · JavaScript</span>
+            </div>
+          </a></li>
+          <li id="work-molovox"><a class="project" href="https://github.com/AmirMolotov/MolovoxLabs">
+            <img class="project-image" src="assets/projects/cover-molovox.webp" alt="Molovox Labs application walkthrough" width="800" height="450" loading="lazy" decoding="async">
+            <div class="project-info">
+              <div class="project-title"><img class="app-icon" src="assets/projects/icon-molovox.webp" alt="" width="32" height="32"><h3>Molovox Labs</h3><span class="arrow" aria-hidden="true"></span></div>
+              <p>Mix live audio, trigger samples with MIDI, and connect effects through a patch bay.</p>
+              <span class="stack">Go · WebView2</span>
+            </div>
+          </a></li>
+          </ul>
+        </section>
+
+        <section class="panel activity" id="activity" aria-labelledby="activity-title">
+          <header class="section-header">
+            <h2 id="activity-title">GitHub activity</h2>
+            <a class="text-link" href="https://github.com/AmirMolotov#contribution-activity">Latest activity <span class="arrow" aria-hidden="true"></span></a>
+          </header>
+          <p class="activity-summary"><strong>1,217 contributions</strong> in the year through <time datetime="2026-12-08">Dec 8, 2026</time></p>
+          <div class="months" hidden aria-hidden="true"><span>Jan</span><span>Mar</span><span>May</span><span>Jul</span><span>Sep</span><span>Nov</span></div>
+          <div class="calendar" hidden role="img" aria-label="Contribution calendar. Darker squares indicate fewer contributions and brighter squares indicate more."></div>
+          <div class="legend" hidden aria-hidden="true">Less <i data-level="0"></i><i data-level="1"></i><i data-level="2"></i><i data-level="3"></i><i data-level="4"></i> More</div>
+        </section>
+      </main>
+    </div>
   </div>
 </body>
 </html>

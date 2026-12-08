@@ -75,9 +75,10 @@ calendar.hidden = false;
 document.querySelector(".months").hidden = false;
 document.querySelector(".legend").hidden = false;
 
-const sectionLinks = [...document.querySelectorAll(".rail nav a")];
+const sectionLinks = [...document.querySelectorAll(".topbar nav a")];
 function markSection() {
-  const section = location.hash || "#skills";
+  const hash = location.hash || "#intro";
+  const section = hash.startsWith("#work-") ? "#projects" : hash;
   for (const link of sectionLinks) {
     if (link.hash === section) {
       link.setAttribute("aria-current", "location");
