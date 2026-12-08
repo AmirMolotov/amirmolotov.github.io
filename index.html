@@ -4,13 +4,13 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#111418">
-  <meta name="description" content="Amir Sepehri is a software engineer in Shiraz, Iran. Explore his work and skills across full-stack development, system design, DevOps, and AI.">
+  <meta name="description" content="Amir Sepehri is a software engineer working across full-stack development, Web3, distributed systems, DevOps, and applied AI.">
   <title>Amir Sepehri · Developer portfolio</title>
   <link rel="stylesheet" href="style.css">
   <script src="activity.js" defer></script>
 </head>
 <body>
-  <a class="skip" href="#skills">Skip to content</a>
+  <a class="skip" href="#intro">Skip to content</a>
   <div class="layout">
     <aside class="rail" aria-label="Portfolio navigation">
       <div class="identity">
@@ -21,7 +21,7 @@
         <ul>
           <li><a href="#skills">Skills</a></li>
           <li><a href="#background">Background</a></li>
-          <li><a href="#projects">Projects</a></li>
+          <li><a href="#projects">Work</a></li>
           <li><a href="#activity">Activity</a></li>
         </ul>
       </nav>
@@ -30,17 +30,9 @@
 
     <main>
       <div class="opening">
-        <section class="panel skills" id="skills" tabindex="-1" aria-labelledby="headline">
+        <section class="panel intro-panel" id="intro" tabindex="-1" aria-labelledby="headline">
           <h1 id="headline">Software engineer</h1>
-          <p class="intro">I’m Amir Sepehri, a software engineer based in Shiraz, Iran. My work spans frontend and backend development, and my technical interests include distributed systems, infrastructure, and AI.</p>
-          <dl class="skill-list">
-            <div><dt>Frontend development</dt><dd>JavaScript, HTML, CSS, React, Vue</dd></div>
-            <div><dt>Backend development</dt><dd>Go, Rust, Java, Node.js, GraphQL</dd></div>
-            <div><dt>System design</dt><dd>Distributed systems, horizontal scaling, Kafka</dd></div>
-            <div><dt>DevOps</dt><dd>Kubernetes and container orchestration</dd></div>
-            <div><dt>Generative AI and machine learning</dt><dd>Large language models (LLMs), retrieval-augmented generation (RAG), ML</dd></div>
-            <div><dt>Data and integrations</dt><dd>PostgreSQL, MongoDB, RabbitMQ</dd></div>
-          </dl>
+          <p class="intro">I’m Amir Sepehri, a software engineer in Shiraz, Iran. I work across frontend and backend development, from interfaces and APIs to the infrastructure that runs them. My work includes Web3 and Telegram Mini Apps, and my technical focus also includes distributed systems, DevOps, and applied AI.</p>
         </section>
         <figure class="panel portrait">
           <img src="avatar.webp" width="460" height="460" alt="Amir Sepehri outdoors">
@@ -48,13 +40,43 @@
         </figure>
       </div>
 
+      <section class="panel technologies" id="skills" aria-labelledby="technologies-title">
+        <h2 id="technologies-title">Technologies</h2>
+        <dl class="skill-list">
+          <div><dt>Frontend</dt><dd>JavaScript, TypeScript, HTML, CSS, React, Redux, Vue, AngularJS, Next.js, Nuxt, React Spectrum, Vuetify, Materialize CSS, Leaflet, Chrome extensions</dd></div>
+          <div><dt>Backend and APIs</dt><dd>Go, Rust, Java, Node.js, Express, FeathersJS, GraphQL, Apollo Client, ServiceNow, Socket.IO</dd></div>
+          <div><dt>Databases and identity</dt><dd>PostgreSQL, MongoDB, SQLite, Cloud Firestore, Firebase Authentication, Sequelize, Knex</dd></div>
+          <div><dt>System design</dt><dd>Distributed systems, horizontal scaling, event-driven architecture, real-time data, Kafka, RabbitMQ</dd></div>
+          <div><dt>DevOps</dt><dd>Docker, Kubernetes, GitHub Actions, CI/CD</dd></div>
+          <div><dt>Web3</dt><dd>Telegram Mini Apps, consumer crypto products, Web3 gaming</dd></div>
+          <div><dt>Generative AI and machine learning</dt><dd>Large language models (LLMs), retrieval-augmented generation (RAG), machine learning</dd></div>
+          <div><dt>Desktop tooling</dt><dd>WebView2, Wails, Rune</dd></div>
+        </dl>
+      </section>
+
       <section class="panel background" id="background" aria-labelledby="background-title">
         <header class="section-header">
           <h2 id="background-title">Background</h2>
           <a class="text-link" href="https://www.linkedin.com/in/amir-sepehri-119499133/">LinkedIn <span class="arrow" aria-hidden="true"></span></a>
         </header>
-        <p>I studied computer science at Shiraz University. My web projects have included student services, survey tools, and real-time maps for tracking moving targets.</p>
-        <p>For an internal resource allocation app, I built a React interface that let teams see who was assigned to each project and worked on the ServiceNow and GraphQL backend that supplied the data.</p>
+        <p>I studied computer science at Shiraz University. My experience spans accessible web interfaces, real-time data and messaging, performance work, and integrations with third-party services.</p>
+      </section>
+
+      <section class="panel projects" id="projects" aria-labelledby="projects-title">
+        <header class="section-header">
+          <h2 id="projects-title">Selected work</h2>
+          <a class="text-link" href="https://github.com/AmirMolotov?tab=repositories">All repositories <span class="arrow" aria-hidden="true"></span></a>
+        </header>
+        <ul class="project-list">
+          <li><a class="project featured" href="https://momentummania.com/">
+            <div><h3>Momentum Mania</h3><p>A Telegram game built around predicting short-term movements in crypto prices.</p></div>
+            <span class="stack">Telegram Mini App</span><span class="arrow" aria-hidden="true"></span>
+          </a></li>
+          <li><a class="project" href="https://ticktom.com/landing">
+            <div><h3>TiCkTOM Universe</h3><p>A Web3 strategy game with a live map, player raids, and an in-game marketplace.</p></div>
+            <span class="stack">Web3 gaming</span><span class="arrow" aria-hidden="true"></span>
+          </a></li>
+        </ul>
       </section>
 
       <section class="panel activity" id="activity" aria-labelledby="activity-title">
@@ -66,35 +88,6 @@
         <div class="months" hidden aria-hidden="true"><span>Jan</span><span>Mar</span><span>May</span><span>Jul</span><span>Sep</span><span>Nov</span></div>
         <div class="calendar" hidden role="img" aria-label="Contribution calendar. Darker squares indicate fewer contributions and brighter squares indicate more."></div>
         <div class="legend" hidden aria-hidden="true">Less <i data-level="0"></i><i data-level="1"></i><i data-level="2"></i><i data-level="3"></i><i data-level="4"></i> More</div>
-      </section>
-
-      <section class="panel projects" id="projects" aria-labelledby="projects-title">
-        <header class="section-header">
-          <h2 id="projects-title">Selected projects</h2>
-          <a class="text-link" href="https://github.com/AmirMolotov?tab=repositories">All repositories <span class="arrow" aria-hidden="true"></span></a>
-        </header>
-        <ul class="project-list">
-          <li><a class="project featured" href="https://github.com/AmirMolotov/MolovoxLabs">
-            <div><h3>Molovox Labs</h3><p>A Windows soundboard and video sampler with live mixing, MIDI triggers, and a patch bay.</p></div>
-            <span class="stack">Go · WebView2</span><span class="arrow" aria-hidden="true"></span>
-          </a></li>
-          <li><a class="project" href="https://github.com/AmirMolotov/molo-tracker">
-            <div><h3>Molo Tracker</h3><p>Review foreground app usage in a timeline, charts, and a calendar.</p></div>
-            <span class="stack">Rust · Rune</span><span class="arrow" aria-hidden="true"></span>
-          </a></li>
-          <li><a class="project" href="https://github.com/AmirMolotov/molo-view">
-            <div><h3>Molo View</h3><p>Arrange videos in a resizable wall and hover over a tile to hear its audio.</p></div>
-            <span class="stack">Rust · JavaScript</span><span class="arrow" aria-hidden="true"></span>
-          </a></li>
-          <li><a class="project" href="https://github.com/AmirMolotov/molo-typer">
-            <div><h3>Molo Typer</h3><p>Play a typing game that follows a song’s timestamped lyrics.</p></div>
-            <span class="stack">Rust · JavaScript</span><span class="arrow" aria-hidden="true"></span>
-          </a></li>
-          <li><a class="project" href="https://github.com/AmirMolotov/molotov-tree-mapper">
-            <div><h3>Molotov Tree Mapper</h3><p>Export a folder tree and selected files to Markdown, then restore from a report.</p></div>
-            <span class="stack">Go · Wails</span><span class="arrow" aria-hidden="true"></span>
-          </a></li>
-        </ul>
       </section>
     </main>
   </div>
