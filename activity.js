@@ -74,19 +74,3 @@ calendar.append(cells);
 calendar.hidden = false;
 document.querySelector(".months").hidden = false;
 document.querySelector(".legend").hidden = false;
-
-const sectionLinks = [...document.querySelectorAll(".topbar nav a")];
-function markSection() {
-  const hash = location.hash || "#intro";
-  const section = hash.startsWith("#work-") ? "#projects" : hash;
-  for (const link of sectionLinks) {
-    if (link.hash === section) {
-      link.setAttribute("aria-current", "location");
-    } else {
-      link.removeAttribute("aria-current");
-    }
-  }
-}
-
-window.addEventListener("hashchange", markSection);
-markSection();

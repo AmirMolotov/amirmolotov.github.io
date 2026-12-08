@@ -1,3 +1,3 @@
 # Portfolio design
 
-The profile uses a graphite workspace with a compact top bar, a work index, and a profile panel alongside a featured project. Shared insets align the biography and technology groups. Project cards pair covers and icons with short descriptions. Smaller screens keep the top navigation and move the work cards into one column. Focus rings and short press feedback support keyboard and touch use.
+The profile uses square graphite panels around a horizontal page track. The top navigation and previous and next controls switch among Profile, Technologies, Work, and Activity. The work index links directly to individual project cards. Only the active page is interactive. Pointer navigation slides the track in the direction of travel. Keyboard navigation and reduced-motion preferences switch pages immediately.
