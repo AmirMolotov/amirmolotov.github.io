@@ -135,9 +135,11 @@ h1 { font-size: clamp(2.15rem, 4.1vw, 4rem); line-height: 1; letter-spacing: -.0
   font-size: .84rem;
   font-weight: 650;
 }
-.projects, .activity { padding: 22px clamp(18px, 3.1vw, 46px); }
+.projects, .activity, .background { padding: 22px clamp(18px, 3.1vw, 46px); }
 .section-header { display: flex; align-items: center; justify-content: space-between; gap: 4px 20px; flex-wrap: wrap; }
 h2 { font-size: clamp(1.35rem, 2.2vw, 1.8rem); line-height: 1.18; letter-spacing: -.028em; font-weight: 650; }
+.background p { color: var(--muted); line-height: 1.55; max-width: 70ch; }
+.background p + p { margin-top: .75rem; }
 .project-list { margin-top: 8px; }
 .project-list li { border-top: 1px solid var(--rule); }
 .project {
@@ -200,7 +202,7 @@ h2 { font-size: clamp(1.35rem, 2.2vw, 1.8rem); line-height: 1.18; letter-spacing
   .layout { width: min(100% - 32px, 640px); grid-template-columns: minmax(0, 1fr); gap: 15px; margin: 16px auto 28px; }
   .rail { position: static; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 6px 16px; border: 0; padding: 4px 0 2px; }
   .rail nav { margin: 0; }
-  .rail nav ul { display: flex; gap: 4px; }
+  .rail nav ul { display: flex; flex-wrap: wrap; gap: 4px; }
   .rail .profile-link { display: none; }
 }
 @media (max-width: 540px) {
