@@ -1,7 +1,7 @@
 const stage = document.querySelector(".page-stage");
 const track = document.querySelector(".page-track");
 const pages = [...track.querySelectorAll("[data-page]")];
-const pageLinks = [...document.querySelectorAll(".topbar nav a")];
+const pageLinks = [...document.querySelectorAll(".page-nav a")];
 const controls = document.querySelector(".page-controls");
 const steps = [...controls.querySelectorAll("button")];
 
@@ -84,3 +84,29 @@ for (const button of steps) {
 }
 
 window.addEventListener("hashchange", () => showPage(location.hash));
+
+const featuredShelf = document.querySelector(".featured-shelf");
+const featuredControls = document.querySelector(".featured-controls");
+const featuredButtons = [...featuredControls.querySelectorAll("button")];
+const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
+
+function updateFeaturedControls() {
+  const end = featuredShelf.scrollWidth - featuredShelf.clientWidth;
+  featuredButtons[0].disabled = featuredShelf.scrollLeft <= 1;
+  featuredButtons[1].disabled = featuredShelf.scrollLeft >= end - 1;
+}
+
+for (const button of featuredButtons) {
+  button.addEventListener("click", event => {
+    const [first, second] = featuredShelf.children;
+    featuredShelf.scrollBy({
+      left: (second.offsetLeft - first.offsetLeft) * Number(button.dataset.featured),
+      behavior: reducedMotion.matches || event.detail === 0 ? "instant" : "smooth"
+    });
+  });
+}
+
+featuredControls.hidden = false;
+featuredShelf.addEventListener("scroll", updateFeaturedControls, { passive: true });
+new ResizeObserver(updateFeaturedControls).observe(featuredShelf);
+updateFeaturedControls();

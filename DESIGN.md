@@ -1,3 +1,3 @@
 # Portfolio design
 
-Deep blue frosted glass sits over a dark abstract glass wallpaper. The top navigation and previous and next controls switch among Profile, Technologies, Experience, Work, and Activity on a horizontal track. The work index links directly to individual project cards. Keyboard navigation and reduced-motion preferences switch pages immediately.
+The portfolio sits in a charcoal frame on a lavender canvas. Its profile rail holds identity and skills. Overview shows public GitHub counts, a horizontally scrolling selection of work, and a contribution calendar. Technologies, Experience, Work, and Activity retain their own views on the existing page track. Experience uses a dated career ledger with the role and contribution together.

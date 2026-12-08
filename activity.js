@@ -55,22 +55,24 @@ const weeks = [
   "101----",
 ];
 
-const calendar = document.querySelector(".calendar");
-const cells = document.createDocumentFragment();
+for (const calendar of document.querySelectorAll(".calendar")) {
+  const cells = document.createDocumentFragment();
 
-for (const week of weeks) {
-  const column = document.createElement("span");
-  column.className = "week";
-  for (const level of week) {
-    const cell = document.createElement("i");
-    cell.dataset.level = level;
-    column.append(cell);
+  for (const week of weeks) {
+    const column = document.createElement("span");
+    column.className = "week";
+    for (const level of week) {
+      const cell = document.createElement("i");
+      cell.dataset.level = level;
+      column.append(cell);
+    }
+    cells.append(column);
   }
-  cells.append(column);
-}
 
-calendar.parentElement.style.setProperty("--weeks", weeks.length);
-calendar.append(cells);
-calendar.hidden = false;
-document.querySelector(".months").hidden = false;
-document.querySelector(".legend").hidden = false;
+  const card = calendar.parentElement;
+  card.style.setProperty("--weeks", weeks.length);
+  calendar.append(cells);
+  calendar.hidden = false;
+  card.querySelector(".months").hidden = false;
+  card.querySelector(".legend").hidden = false;
+}
